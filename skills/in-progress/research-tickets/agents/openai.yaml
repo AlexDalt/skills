@@ -1,0 +1,5 @@
+interface:
+  display_name: "Research Tickets"
+  short_description: "Turn research questions into verifiable artifact tickets"
+policy:
+  allow_implicit_invocation: false
