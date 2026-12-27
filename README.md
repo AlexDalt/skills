@@ -28,7 +28,6 @@ Skills for daily code work.
 
 - **`/prototype`**: [prototype](./skills/engineering/prototype/SKILL.md): build a throwaway prototype to answer a design question, either a single shareable HTML file for state/logic questions, or several radically different UI variations toggleable from one route.
 - **`/diagnosing-bugs`**: [diagnosing-bugs](./skills/engineering/diagnosing-bugs/SKILL.md): disciplined diagnosis loop for hard bugs and performance regressions: build a tight feedback loop that goes red on this bug, then minimise, hypothesise, instrument, fix, regression-test.
-- **`/research`**: [research](./skills/engineering/research/SKILL.md): investigate a question against high-trust primary sources and capture the findings as a cited Markdown file in the repo, run as a background agent.
 - **`/tdd`**: [tdd](./skills/engineering/tdd/SKILL.md): test-driven development with a red-green-refactor loop. Builds features or fixes bugs one vertical slice at a time.
 - **`/domain-modeling`**: [domain-modeling](./skills/engineering/domain-modeling/SKILL.md): actively build and sharpen a project's domain model: challenge terms against the glossary, stress-test with edge-case scenarios, and update `GLOSSARY.md` and ADRs inline.
 - **`/codebase-design`**: [codebase-design](./skills/engineering/codebase-design/SKILL.md): shared discipline and vocabulary for designing deep modules: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface.
@@ -67,7 +66,7 @@ The flows below are grounded in the [`auto-route`](./skills/engineering/auto-rou
 - **Hard bug or regression:** `/diagnosing-bugs` → `/retro` to fix the problem and identify preventive improvements.
 - **Architecture upkeep:** `/improve-codebase-architecture` → explore the chosen candidate → `/to-spec` and `/to-tickets` if it needs a larger build.
 - **Huge, uncertain effort:** `/wayfinder` → `/to-spec` → `/to-tickets` → implementation. Wayfinding resolves decisions, not deliverables.
-- **Unanswered design question:** `/research` for evidence or `/prototype` for a runnable answer, then bring the findings back into planning.
+- **Unanswered design question:** `/prototype` for a runnable answer, then bring the findings back into planning.
 - **Review and delivery:** `/code-review` against a fixed base → `/pr` when preparing a pull request → `/retro` before clearing the session. Implementation skills already include code review.
 - **Change directory, harness, or collaborator:** `/handoff` to make the conversation portable.
 - **Non-code decision:** `/grill-me`; use `/to-questionnaire` when the answer needs someone else's input, or `/wait-what` when an explanation does not land.
