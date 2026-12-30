@@ -1,0 +1,5 @@
+interface:
+  display_name: "Catchup"
+  short_description: "Brief recent work across an OpenCode server"
+policy:
+  allow_implicit_invocation: false
