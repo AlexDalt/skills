@@ -1,3 +1,5 @@
+> **Archived.** The catchup skill was removed for the upcoming v1.4.0 release. There is no direct replacement.
+
 ## What it does
 
 `catchup` gives a short briefing across projects on the current OpenCode server. It reads existing work without starting tasks, answering questions or approving permissions.

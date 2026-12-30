@@ -41,7 +41,6 @@ General workflow tools, not code-specific.
 
 **User-invoked**
 
-- **`/catchup`**: [catchup](./skills/productivity/catchup/SKILL.md): brief recent work across projects on the current OpenCode server without changing other sessions; defaults to four hours.
 - **`/grill-me`**: [grill-me](./skills/productivity/grill-me/SKILL.md): get relentlessly interviewed about a plan or design until every branch of the design tree is resolved.
 - **`/handoff`**: [handoff](./skills/productivity/handoff/SKILL.md): compact the current conversation into a handoff document so another agent (or a fresh harness, directory, or colleague) can continue the work.
 - **`/teach`**: [teach](./skills/productivity/teach/SKILL.md): teach the user a new skill or concept over multiple sessions, using the current directory as a stateful teaching workspace.
